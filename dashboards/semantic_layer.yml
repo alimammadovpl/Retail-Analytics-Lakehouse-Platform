@@ -1,0 +1,24 @@
+metrics:
+  - name: gross_revenue
+    label: Gross Revenue
+    type: sum
+    expression: gross_revenue
+    table: retail_analytics.gold.fact_orders
+  - name: orders
+    label: Orders
+    type: count_distinct
+    expression: order_id
+    table: retail_analytics.gold.fact_orders
+  - name: units_sold
+    label: Units Sold
+    type: sum
+    expression: quantity
+    table: retail_analytics.gold.fact_orders
+
+dimensions:
+  - name: order_date
+    table: retail_analytics.gold.fact_orders
+  - name: category
+    table: retail_analytics.gold.dim_products
+  - name: loyalty_tier
+    table: retail_analytics.gold.dim_customers

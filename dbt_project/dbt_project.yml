@@ -1,0 +1,22 @@
+name: retail_analytics_lakehouse
+version: 1.0.0
+config-version: 2
+
+profile: retail_analytics_lakehouse
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - target
+  - dbt_packages
+
+models:
+  retail_analytics_lakehouse:
+    staging:
+      +schema: silver
+      +materialized: view
+    marts:
+      +schema: gold
+      +materialized: table

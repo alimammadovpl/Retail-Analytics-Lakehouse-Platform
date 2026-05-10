@@ -1,0 +1,4 @@
+customer_id,email,first_name,last_name,country,loyalty_tier
+C-001,ava.chen@example.com,Ava,Chen,US,Gold
+C-002,marco.rossi@example.com,Marco,Rossi,IT,Silver
+C-003,nora.owens@example.com,Nora,Owens,US,Bronze

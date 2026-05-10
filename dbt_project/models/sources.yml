@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: silver
+    catalog: retail_analytics
+    schema: silver
+    tables:
+      - name: silver_orders
+      - name: silver_customers
+      - name: silver_products

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+target/
+dbt_packages/
+logs/
+*.log
+data/warehouse/
+data/checkpoints/
+*.crc
+_delta_log/

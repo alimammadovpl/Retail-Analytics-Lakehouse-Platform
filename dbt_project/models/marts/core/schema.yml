@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: Customer dimension for retail analytics.
+    columns:
+      - name: customer_key
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+  - name: dim_products
+    description: Product dimension for retail analytics.
+    columns:
+      - name: product_key
+        tests:
+          - not_null
+          - unique
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+  - name: fact_orders
+    description: Order line fact table with conformed customer and product dimensions.
+    columns:
+      - name: order_line_key
+        tests:
+          - not_null
+          - unique
+      - name: customer_key
+        tests:
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_key
+      - name: product_key
+        tests:
+          - relationships:
+              to: ref('dim_products')
+              field: product_key

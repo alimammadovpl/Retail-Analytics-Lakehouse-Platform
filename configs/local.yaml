@@ -1,0 +1,31 @@
+environment: local
+app_name: Retail Analytics Lakehouse Platform
+
+catalog:
+  bronze_schema: bronze
+  silver_schema: silver
+  gold_schema: gold
+
+paths:
+  warehouse: data/warehouse
+  checkpoints: data/checkpoints
+  raw_orders_csv: data/raw/csv/orders.csv
+  raw_customers_csv: data/raw/csv/customers.csv
+  raw_products_json: data/raw/json/products.json
+
+tables:
+  bronze_orders: bronze_orders
+  bronze_customers: bronze_customers
+  bronze_products: bronze_products
+  silver_orders: silver_orders
+  silver_customers: silver_customers
+  silver_products: silver_products
+  fact_orders: fact_orders
+  dim_customers: dim_customers
+  dim_products: dim_products
+
+write:
+  mode: overwrite
+  partition_by:
+    bronze_orders: order_date
+    fact_orders: order_date

@@ -1,0 +1,26 @@
+[
+  {
+    "product_id": "P-100",
+    "sku": "APP-001",
+    "product_name": "Premium Hoodie",
+    "category": "Apparel",
+    "brand": "Northstar",
+    "list_price": 49.99
+  },
+  {
+    "product_id": "P-200",
+    "sku": "ELE-020",
+    "product_name": "Wireless Headphones",
+    "category": "Electronics",
+    "brand": "Pulse",
+    "list_price": 129.00
+  },
+  {
+    "product_id": "P-300",
+    "sku": "HOM-110",
+    "product_name": "Ceramic Mug Set",
+    "category": "Home Goods",
+    "brand": "Hearthline",
+    "list_price": 19.50
+  }
+]

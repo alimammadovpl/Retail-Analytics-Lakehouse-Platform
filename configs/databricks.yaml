@@ -1,0 +1,32 @@
+environment: databricks
+app_name: Retail Analytics Lakehouse Platform
+
+catalog:
+  name: retail_analytics
+  bronze_schema: bronze
+  silver_schema: silver
+  gold_schema: gold
+
+paths:
+  warehouse: /Volumes/retail_analytics/lakehouse/warehouse
+  checkpoints: /Volumes/retail_analytics/lakehouse/checkpoints
+  raw_orders_csv: /Volumes/retail_analytics/raw/orders/orders.csv
+  raw_customers_csv: /Volumes/retail_analytics/raw/customers/customers.csv
+  raw_products_json: /Volumes/retail_analytics/raw/products/products.json
+
+tables:
+  bronze_orders: bronze_orders
+  bronze_customers: bronze_customers
+  bronze_products: bronze_products
+  silver_orders: silver_orders
+  silver_customers: silver_customers
+  silver_products: silver_products
+  fact_orders: fact_orders
+  dim_customers: dim_customers
+  dim_products: dim_products
+
+write:
+  mode: overwrite
+  partition_by:
+    bronze_orders: order_date
+    fact_orders: order_date

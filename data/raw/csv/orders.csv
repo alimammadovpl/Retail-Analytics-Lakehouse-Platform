@@ -1,0 +1,5 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,currency
+O-1001,C-001,P-100,2026-05-01,2,49.99,USD
+O-1002,C-002,P-200,2026-05-01,1,129.00,USD
+O-1003,C-001,P-300,2026-05-02,3,19.50,USD
+O-1004,C-003,P-100,2026-05-03,1,49.99,USD
